@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mon apprentissage | RougaTech Academy</title>
+<meta name="description" content="Votre espace de formation RougaTech Academy.">
+<link rel="canonical" href="https://academy.rougatech.com/apprendre/">
+<meta property="og:type" content="website"><meta property="og:title" content="Mon apprentissage | RougaTech Academy"><meta property="og:description" content="Votre espace de formation RougaTech Academy."><meta property="og:url" content="https://academy.rougatech.com/apprendre/"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="RougaTech Academy">
+<meta name="theme-color" content="#0d1b34">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/academy.css">
+<meta name="robots" content="noindex">
+</head>
+<body data-root="../" class="learn-page"><header class="hdr"><div class="wrap">
+<a class="brand" href="../" aria-label="RougaTech Academy — accueil"><img src="../assets/logo.png" alt="ROUGATECH" width="78" height="26"><b>ACADEMY</b></a>
+<form class="search" data-search action="../" method="get" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input name="q" type="search" placeholder="Rechercher une formation…" aria-label="Rechercher une formation"></form>
+<button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="nav" aria-label="Navigation principale">
+<a href="../#formations">Formations</a><a href="../formateur/">Formateur</a><a href="../contact/">Contact</a>
+<span class="guest"><a href="../inscription/">Se connecter</a><a class="btn btn-blue btn-sm" href="../inscription/">Commencer gratuitement</a></span>
+<span class="me"><a href="../apprendre/" data-my-learning>Mon apprentissage</a><a href="#" data-logout title="Se déconnecter" aria-label="Se déconnecter"><span class="avatar" data-user-initial>R</span></a></span>
+</nav></div></header>
+<main class="lp" id="player">
+ <div class="lp-main">
+  <div class="lp-top"><a id="crumb-course" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg><span></span></a><span class="mute" style="font-size:14px">Bonjour <b data-user-name></b> 👋</span></div>
+  <div class="stage" id="stage"></div>
+  <div class="lesson-card">
+   <div class="hd"><div><div class="sub" id="l-num"></div><h1 id="l-title"></h1></div><button class="btn btn-line btn-sm done-btn" id="done-btn" aria-pressed="false">Marquer comme terminée</button></div>
+   <div class="txt" id="l-body"></div>
+  </div>
+  <div class="nextbox"><div><small>Leçon suivante</small><b id="next-title"></b></div><button class="btn btn-saf btn-sm" id="next-btn"></button></div>
+ </div>
+ <aside class="lp-side">
+  <div class="sh"><h2 id="side-title"></h2><div class="pgl"><span id="pg-txt"></span><span id="pg-pct"></span></div><div class="bar"><i id="pg-bar" style="width:0"></i></div></div>
+  <div class="lessons" id="lessons"></div>
+  <div class="unlock"><b>Débloquez toute la formation</b><p>Accédez à toutes les leçons et à l'accompagnement.</p><button class="btn btn-sm" id="unlock-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Débloquer maintenant</button></div>
+ </aside>
+</main>
+<div class="modal" id="paywall" role="dialog" aria-modal="true" aria-labelledby="pw-title"><div class="dlg">
+ <div class="top"><button class="x" data-close aria-label="Fermer">×</button><div class="lk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h2 id="pw-title">Débloquez la formation</h2><p>Bravo pour votre première leçon ! Continuez avec la formation complète.</p></div>
+ <div class="bd"><ul id="pw-list"></ul><div id="pw-price"></div><div class="pay"><a class="btn btn-wa btn-block" id="pw-wa" href="#"><svg width="20" height="20" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4s-1.2 1.2-1.2 2.9 1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.4z"/></svg> Débloquer via WhatsApp</a><button class="btn btn-line btn-block" data-close>Plus tard</button></div><div class="mm">Paiement par Mobile Money, confirmé sur WhatsApp</div></div>
+</div></div>
+<script src="../assets/academy-data.js"></script>
+<script src="../assets/academy.js" defer></script>
+</body></html>
